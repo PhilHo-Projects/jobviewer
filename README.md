@@ -8,7 +8,7 @@ UI, Express + SQLite backend, deployed on Coolify.
 - Vanilla TypeScript frontend built with Vite.
 - Express 4 + TypeScript API on Node 22 (the Dockerfile's `node:22.x-alpine` pin).
 - `better-sqlite3` in WAL mode on a persistent volume.
-- Better Auth 1.7.28 (exact pin) owns identity entirely; there is no second auth path.
+- Better Auth 1.7.31 (exact pin) owns identity entirely; there is no second auth path.
   Migration 5 dropped the `account.issuer` column that 1.7.0–1.7.2 required; 1.7.3+
   refuses to start while it exists. `scripts/undo-auth-migration-5.sql` restores it for a
   rollback to 1.7.1. After any Better Auth bump, run the full suite on the production Node
